@@ -1,8 +1,5 @@
 
-// Auteurs: Thi Ngoc Linh Nguyen et Kotchami Rotimi Emery Adjile
-// Le projet est remis en retard, car je pensais que dimanche est le 10 août... 
-// Mon coéquipier vous a partagé une vidéo pour le fonctionnement de notre programme la date de la remise
-// J'ai inclus aussi une vidéo du fonctionnement du programme sur ma machine au cas des problèmes avec le TP1
+// Auteurs: Thi Ngoc Linh Nguyen et Kotchami Rotimi Emery Adjile 
 
 import javafx.application.Application;
 import javafx.application.Platform;
